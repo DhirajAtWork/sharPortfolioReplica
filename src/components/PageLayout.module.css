@@ -1,0 +1,22 @@
+.navbar {
+  background-color: #000;
+  color: #fff;
+  text-transform: lowercase;
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  padding: 1rem;
+  font-size: 20px;
+  line-height: 28px;
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  font-family: "Roboto Mono", monospace;
+}
+
+.closeBtn:hover {
+  outline: 0;
+  transform: scale(1.1);
+  transition: transform 0.1s ease-in-out;
+  cursor: default;
+}
